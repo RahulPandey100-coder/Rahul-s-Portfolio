@@ -1,0 +1,183 @@
+/* ---------- Global Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  line-height: 1.6;
+  background: #fafafa;
+  color: #222;
+}
+header {
+  background: #222;
+  color: #fff;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  font-size: 1.5rem;
+}
+
+/* ---------- Navbar ---------- */
+nav {
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #00aced;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+}
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+.nav-links.active {
+  display: block;
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background: #333;
+  padding: 10px;
+  border-radius: 5px;
+}
+.nav-links.active a {
+  display: block;
+  padding: 10px;
+}
+
+/* ---------- Hero Section ---------- */
+#hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; /* full screen */
+  background: linear-gradient(135deg, #f4f4f4, #e2e2e2);
+  text-align: center;
+  padding: 20px;
+}
+.profile-pic {
+  width: 140px !important;    /* force smaller size */
+  height: 140px !important;
+  border-radius: 50% !important; /* perfect circle */
+  object-fit: cover !important;  /* crop nicely */
+  border: 3px solid #00aced;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+
+/* Typing effect */
+.typing-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #222;
+  border-right: 3px solid #00aced;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: typing 5s steps(40, end) forwards, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* ---------- Sections ---------- */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+#about { background: #f4f4f4; }
+#skills { background: #e2e2e2; }
+#projects { background: #f4f4f4; }
+#contact { background: #e2e2e2; }
+
+/* ---------- Project Styling ---------- */
+.project {
+  margin: 20px auto;
+  max-width: 600px;
+  text-align: left;
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.project h3 a {
+  color: #0077a3;
+  text-decoration: none;
+}
+.project h3 a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Digital Clock ---------- */
+#clock {
+  font-size: 2rem;
+  margin-top: 15px;
+  color: #00aced;
+}
+
+/* ---------- Contact Form ---------- */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input, textarea, button {
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  outline: none;
+}
+button {
+  background: #00aced;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: #0077a3;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  nav {
+    display: none;
+  }
+  .hamburger {
+    display: flex;
+  }
+}
